@@ -1,0 +1,54 @@
+```gitignore
+# Gradle
+.gradle/
+build/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Local config
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Compose
+composeApp/build/
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated
+generated/
+schemas/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keystore
+*.jks
+*.keystore
+
+# Database / local files
+*.db
+*.db-wal
+*.db-shm
+
+# Desktop runtime files
+.showtime/
+
+# KSP
+.ksp/
+
+# tmp
+tmp/
+```
+
+__MACOSX

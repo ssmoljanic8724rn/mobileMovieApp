@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew :kotlin:compileCommonMainKotlinMetadata:*)",
+      "Bash(./gradlew :androidApp:assembleDebug:*)",
+      "Bash(./gradlew :desktopApp:classes:*)",
+      "Bash(./gradlew :kotlin:compileKotlinJvm:*)",
+      "WebFetch(domain:rma.finlab.rs)",
+      "Bash(./gradlew :composeApp:compileKotlinJvm)",
+      "Bash(./gradlew :desktopApp:run)",
+      "Bash(curl -s https://rma.finlab.rs/beskar/stats)",
+      "Bash(python3 -m json.tool)",
+      "Bash(./gradlew :composeApp:compileKotlinJvm :desktopApp:compileKotlin)",
+      "Bash(./gradlew :composeApp:compileKotlinJvm :composeApp:compileKotlinAndroid)",
+      "Bash(./gradlew :desktopApp:compileKotlin :composeApp:compileKotlinJvm)",
+      "Bash(./gradlew :androidApp:compileDebugKotlin)"
+    ]
+  }
+}
